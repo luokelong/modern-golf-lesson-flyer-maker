@@ -1,0 +1,8 @@
+{
+  "name": "Modern Golf Lesson Flyer Maker",
+  "description": "Customize headlines, offer badge, highlights & contact info — 100% vector printable golf lesson flyer maker.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
